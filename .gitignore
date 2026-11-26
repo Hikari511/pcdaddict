@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+/data/
+/results/
+/src.zip
+.env
